@@ -22,10 +22,8 @@ void guessGame() {
             std::cout << "Attempts Used: "<< total;
             break;
         }
-        else{
-            std::cout << "Game Over";
-        }
     }
+    std::cout << "Game Over";
 }
 
 // Locked code
