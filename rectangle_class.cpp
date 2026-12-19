@@ -1,30 +1,36 @@
 #include <iostream>
-#include <string>
-class rectangle{
-private:
-    double lenght;
-    double width;
+using namespace std;
+
+// Write your class here
+class Rectangle{
 public:
-    void set_length(double l){
-        lenght=l;
+    int length;
+    int width;
+
+    int perimeter(){
+        return (2*(length+width));
     }
-    void set_width(double w){
-        width=w;
+    bool isSquare(){
+        if (length==width){
+            return true;
+        }
+        else{
+            return false;
+        }
     }
-    double calc_para(){
-        return ((lenght+width)*2);
-    }
-    double calc_area(){
-        return lenght*width;
+    int area(){
+        return length*width;
     }
 };
-int main(){
-    double para_rec;
-    rectangle r1;
-    r1.set_length(2.3);
-    r1.set_width(1.2);
-    para_rec=r1.calc_para();
-    std::cout << para_rec << std::endl;
-    std::cout << r1.calc_area() << std::endl;
+
+// Locked code
+int main() {
+    Rectangle r;
+    cin >> r.length >> r.width;
+
+    cout << "Area: " << r.area() << endl;
+    cout << "Perimeter: " << r.perimeter() << endl;
+    cout << "Square: " << (r.isSquare() ? "Yes" : "No");
+
     return 0;
 }
