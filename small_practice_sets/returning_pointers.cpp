@@ -1,10 +1,10 @@
 #include <iostream>
 
 int* getLargest(int* x,int* y){
-    if(*x>*y){
+    if(*x>=*y){
         return x;
     }
-    else if (*x=*y){
+    else if (*x==*y){
         return x;
     }
     else{
