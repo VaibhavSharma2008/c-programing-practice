@@ -14,13 +14,12 @@ int* getLargest(int arr[],int n){
 
 int& getSmallest(int arr[],int n){
     int smallest=arr[0];
-    int& sml_add=arr[0];
     for(int i= 0; i<n; i++){
         if(smallest>arr[i]){
             smallest=arr[i];
-            sml_add=arr[i];
         }
     }
+    int& sml_add=smallest;
     return sml_add;
     
 }
