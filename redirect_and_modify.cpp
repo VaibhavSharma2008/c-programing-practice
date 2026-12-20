@@ -4,7 +4,7 @@ void update(int*& p, int& x){
     *p+=5;
     x=x*3;
     p=&x;
-    p-=10;
+    *p-=10;
 }
 
 int main() {
