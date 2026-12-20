@@ -1,10 +1,9 @@
 #include <iostream>
 
 void swapValues(int* x, int* y){
-    int* temp;
-    temp=x;
-    x=y;
-    y=temp;
+    int temp = *x;
+    *x=*y;
+    *y=temp;
     std::cout<<"x: "<<*x<<std::endl;
     std::cout<<"y: "<<*y<<std::endl;
 }
