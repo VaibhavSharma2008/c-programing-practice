@@ -1,7 +1,7 @@
 #include <iostream>
 
 void modify(int* p,int& r){
-    *p=10;
+    *p+=10;
     r=2*r;
     p=&r;
     *p+=5;
